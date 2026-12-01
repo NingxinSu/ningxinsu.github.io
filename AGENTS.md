@@ -32,11 +32,14 @@
 - Keep large assets (PDFs/images) in `content/assets/` and reference them from content.
 
 ## Profile and Publication Preferences
+- On December 1, 2026, Ningxin reported that “Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation,” by Shuyang Hao, Shuaijun Liu, Chenglong Zhang, Feiyang You, and Ningxin Su, was accepted by AAAI 2027. The title and author order are recorded in `content/publications.md`.
+- On November 16, 2026, Ningxin requested that paper title links in `content/publications.md` use the homepage link colors (`#6C8EBF`, hover `#5A7DAF`), with no underline and regular font weight.
 - Ningxin Su's publications page bolds Ningxin's name and underlines advised students' names. On September 25, 2026, Ningxin explicitly confirmed that Shuaijun Liu, Feiyang You, Chengyu Wu, Shuyang Hao, Chenglong Zhang, and Xingwei Chen are Ningxin's students.
 - On September 25, 2026, Ningxin reported three accepted NeurIPS 2026 papers: “Beyond Appearance Shifts: Task-Semantic Action Calibration for VLA Models,” “Toward Efficient Reasoning of Large Language Models via Latent Concept-Pyramid Modeling,” and “Patch4Patch: Restoring Structural Connectivity in Patch-based Vision Encoders.” Titles and author order are recorded in `content/publications.md`; paper links are omitted for now as requested.
 - Ningxin confirmed corresponding authorship for the NeurIPS 2026 papers “Beyond Appearance Shifts: Task-Semantic Action Calibration for VLA Models” and “Toward Efficient Reasoning of Large Language Models via Latent Concept-Pyramid Modeling”; mark Ningxin’s name with `<sup>*</sup>` in those entries. Ningxin is not a corresponding author of “Patch4Patch: Restoring Structural Connectivity in Patch-based Vision Encoders.”
 
 ## Profile and Professional Service Preferences
+- On November 16, 2026, Ningxin chose descending year sections with roles grouped within each year and a separate bullet for each conference on `content/professional_services.md`. Each entry should include the conference dates and location. Use confirmed workshop dates when available; otherwise mark the workshop date as to be announced and identify the parent conference date range separately.
 - On November 11, 2026, Ningxin requested that the conference service entries in `content/professional_services.md` be grouped by year and include conference locations. Use descending year headings and split entries covering multiple years into the relevant years.
 - The existing professional service profile records Ningxin as General Co-Chairs of the INFOCOM EIN Workshop 2027 and Organizing Committee Member of the INFOCOM EIN Workshop 2026.
 - In 2026, Ningxin is a panellist on “Agentic AI at the Wireless Edge” at IEEE MASS; a TPC member for ACM WWW, ACM MobiHoc, IEEE MASS, and IEEE ICPADS; and a Session Chair for IEEE/ACM IWQoS and IEEE MASS.
