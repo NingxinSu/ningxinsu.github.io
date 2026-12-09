@@ -28,7 +28,7 @@
 
 <u>Chengyu Wu</u>, Lingjie Duan, **Ningxin Su**<sup>*</sup>. “Can Edge-Cloud Collaboration Enable Embodied Intelligence?” in the Proceedings of the *IEEE International Conference on Computer Communications (INFOCOM)*, Honolulu, Hawaii, USA, May 24–27, 2027.
 
-<u>Shuyang Hao</u>, <u>Shuaijun Liu</u>, <u>Chenglong Zhang</u>, <u>Feiyang You</u>, **Ningxin Su**. “Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation,” in the Proceedings of the *AAAI Conference on Artificial Intelligence (AAAI)*, Montréal, Canada, February 16–23, 2027.
+<u>Shuyang Hao</u>, <u>Shuaijun Liu</u>, <u>Chenglong Zhang</u>, <u>Feiyang You</u>, **Ningxin Su**<sup>*</sup>. “Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation,” in the Proceedings of the *AAAI Conference on Artificial Intelligence (AAAI)*, Montréal, Canada, February 16–23, 2027.
 
 <u>Shuaijun Liu</u>, <u>Feiyang You</u>, <u>Chengyu Wu</u>, <u>Shuyang Hao</u>, <u>Chenglong Zhang</u>, Jingyao Cai, <u>Xingwei Chen</u>, Li Sun, **Ningxin Su**<sup>*</sup>. “Beyond Appearance Shifts: Task-Semantic Action Calibration for VLA Models,” in *Advances in Neural Information Processing Systems (NeurIPS)*, Sydney, Australia, December 6–12, 2026.
 
