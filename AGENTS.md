@@ -32,6 +32,9 @@
 - Keep large assets (PDFs/images) in `content/assets/` and reference them from content.
 
 ## Profile and Publication Preferences
+- On December 9, 2026, Ningxin requested that the INFOCOM 2027, AAAI 2027, and NeurIPS 2026 entries in `content/publications.md` include conference location and date ranges in the style of the other conference papers. For NeurIPS 2026, use the Sydney main venue rather than its satellite locations.
+- On December 9, 2026, Ningxin reported that two papers were accepted by INFOCOM 2027: “LeanGuard: Trace-Driven Conformance Guardrails for Protocol Simulation” by Ningxin Su, Xindan Zhang, Baochun Li, and Bo Li, with Ningxin as first author; and “Can Edge-Cloud Collaboration Enable Embodied Intelligence?” by Chengyu Wu, Lingjie Duan, and Ningxin Su, with Ningxin as corresponding author. Their titles and author order are recorded in `content/publications.md`.
+- As of December 1, 2026, Ningxin's recruitment contact on the homepage is `ningxinsu711@gmail.com`; the page also lists `ningxinsu@hkust-gz.edu.cn` as a general contact address.
 - On December 1, 2026, Ningxin reported that “Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation,” by Shuyang Hao, Shuaijun Liu, Chenglong Zhang, Feiyang You, and Ningxin Su, was accepted by AAAI 2027. The title and author order are recorded in `content/publications.md`.
 - On November 16, 2026, Ningxin requested that paper title links in `content/publications.md` use the homepage link colors (`#6C8EBF`, hover `#5A7DAF`), with no underline and regular font weight.
 - Ningxin Su's publications page bolds Ningxin's name and underlines advised students' names. On September 25, 2026, Ningxin explicitly confirmed that Shuaijun Liu, Feiyang You, Chengyu Wu, Shuyang Hao, Chenglong Zhang, and Xingwei Chen are Ningxin's students.

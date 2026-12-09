@@ -24,13 +24,17 @@
 
 #### Conference Papers
 
-<u>Shuyang Hao</u>, <u>Shuaijun Liu</u>, <u>Chenglong Zhang</u>, <u>Feiyang You</u>, **Ningxin Su**. “Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation,” in *AAAI Conference on Artificial Intelligence (AAAI)*, 2027.
+**Ningxin Su**, Xindan Zhang, Baochun Li, Bo Li. “LeanGuard: Trace-Driven Conformance Guardrails for Protocol Simulation,” in the Proceedings of the *IEEE International Conference on Computer Communications (INFOCOM)*, Honolulu, Hawaii, USA, May 24–27, 2027.
 
-<u>Shuaijun Liu</u>, <u>Feiyang You</u>, <u>Chengyu Wu</u>, <u>Shuyang Hao</u>, <u>Chenglong Zhang</u>, Jingyao Cai, <u>Xingwei Chen</u>, Li Sun, **Ningxin Su**<sup>*</sup>. “Beyond Appearance Shifts: Task-Semantic Action Calibration for VLA Models,” in *Advances in Neural Information Processing Systems (NeurIPS)*, 2026.
+<u>Chengyu Wu</u>, Lingjie Duan, **Ningxin Su**<sup>*</sup>. “Can Edge-Cloud Collaboration Enable Embodied Intelligence?” in the Proceedings of the *IEEE International Conference on Computer Communications (INFOCOM)*, Honolulu, Hawaii, USA, May 24–27, 2027.
 
-Sijia Chen, **Ningxin Su**<sup>*</sup>. “Toward Efficient Reasoning of Large Language Models via Latent Concept-Pyramid Modeling,” in *Advances in Neural Information Processing Systems (NeurIPS)*, 2026.
+<u>Shuyang Hao</u>, <u>Shuaijun Liu</u>, <u>Chenglong Zhang</u>, <u>Feiyang You</u>, **Ningxin Su**. “Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation,” in the Proceedings of the *AAAI Conference on Artificial Intelligence (AAAI)*, Montréal, Canada, February 16–23, 2027.
 
-Yaqi Zhang, Shuntian Yao, Niantai Qu, Runguo Chen, Hanyu Lai, **Ningxin Su**, Li Sun, Sen Su. “Patch4Patch: Restoring Structural Connectivity in Patch-based Vision Encoders,” in *Advances in Neural Information Processing Systems (NeurIPS)*, 2026.
+<u>Shuaijun Liu</u>, <u>Feiyang You</u>, <u>Chengyu Wu</u>, <u>Shuyang Hao</u>, <u>Chenglong Zhang</u>, Jingyao Cai, <u>Xingwei Chen</u>, Li Sun, **Ningxin Su**<sup>*</sup>. “Beyond Appearance Shifts: Task-Semantic Action Calibration for VLA Models,” in *Advances in Neural Information Processing Systems (NeurIPS)*, Sydney, Australia, December 6–12, 2026.
+
+Sijia Chen, **Ningxin Su**<sup>*</sup>. “Toward Efficient Reasoning of Large Language Models via Latent Concept-Pyramid Modeling,” in *Advances in Neural Information Processing Systems (NeurIPS)*, Sydney, Australia, December 6–12, 2026.
+
+Yaqi Zhang, Shuntian Yao, Niantai Qu, Runguo Chen, Hanyu Lai, **Ningxin Su**, Li Sun, Sen Su. “Patch4Patch: Restoring Structural Connectivity in Patch-based Vision Encoders,” in *Advances in Neural Information Processing Systems (NeurIPS)*, Sydney, Australia, December 6–12, 2026.
 
 <u>Xingwei Chen</u>, <u>Shuaijun Liu</u>, <u>Feiyang You</u>, **Ningxin Su**<sup>*</sup>. “<a class="publication-title" href="/assets/xingwei-iros26.pdf">HeteroTac-Lift: Empirical Lift Admission via Heterogeneous Bilateral Tactile Servoing and Risk-Budgeted Compliance</a>,”, in the Proceedings of the *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, Pittsburgh, PA, USA, September 27-October 1, 2026.
 
