@@ -142,6 +142,21 @@ text-decoration: none;
 .publication-title:hover {
 color: #5A7DAF;
 }
+.ccf-badge {
+display: inline-block;
+padding: 0 8px;
+border-radius: 5px;
+background: #fff;
+border: 1px solid currentColor;
+font-size: 0.8em;
+font-weight: 700;
+line-height: 1.75;
+vertical-align: 0.1em;
+white-space: nowrap;
+}
+.ccf-a { color: #BE2346; }
+.ccf-b { color: #087468; }
+.ccf-c { color: #65518c; }
 &lt;/style>
 &lt;blockquote>
 &lt;p>&lt;strong>Note:&lt;/strong> &lt;sup>*&lt;/sup> indicates the corresponding author. Underlined names indicate students advised by Ningxin.&lt;/p></description></item><item><title/><link>/teaching/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/teaching/</guid><description>
