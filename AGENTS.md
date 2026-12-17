@@ -32,6 +32,8 @@
 - Keep large assets (PDFs/images) in `content/assets/` and reference them from content.
 
 ## Profile and Publication Preferences
+- Ningxin prefers a white CCF badge with matching colored text and border at the end of each ranked conference paper, after any resource links, in `content/publications.md` (A berry red (#BE2346), B teal, C purple). Omit badges for unlisted venues. Use the CCF seventh edition (2026).
+- On December 17, 2026, Ningxin reported ICLR 2027 acceptance of “D-JEPA: A Decision-Aligned Latent World Model” and “SemanticTree: Grammar-Aware Tree Allocation for Speculative Decoding.” Ningxin confirmed corresponding authorship for both ICLR 2027 papers. Author order is recorded in `content/publications.md`. All coauthors except Qifu Wen and Xi Lin are advised students, including Xuhao Liu.
 - On December 9, 2026, Ningxin requested that the INFOCOM 2027, AAAI 2027, and NeurIPS 2026 entries in `content/publications.md` include conference location and date ranges in the style of the other conference papers. For NeurIPS 2026, use the Sydney main venue rather than its satellite locations.
 - On December 9, 2026, Ningxin reported that two papers were accepted by INFOCOM 2027: “LeanGuard: Trace-Driven Conformance Guardrails for Protocol Simulation” by Ningxin Su, Xindan Zhang, Baochun Li, and Bo Li, with Ningxin as first author; and “Can Edge-Cloud Collaboration Enable Embodied Intelligence?” by Chengyu Wu, Lingjie Duan, and Ningxin Su, with Ningxin as corresponding author. Their titles and author order are recorded in `content/publications.md`.
 - As of December 1, 2026, Ningxin's recruitment contact on the homepage is `ningxinsu711@gmail.com`; the page also lists `ningxinsu@hkust-gz.edu.cn` as a general contact address.
