@@ -57,9 +57,6 @@ Sijia Chen, **Ningxin Su**<sup>*</sup>. “Toward Efficient Reasoning of Large L
 
 Yaqi Zhang, Shuntian Yao, Niantai Qu, Runguo Chen, Hanyu Lai, **Ningxin Su**, Li Sun, Sen Su. “Patch4Patch: Restoring Structural Connectivity in Patch-based Vision Encoders,” in *Advances in Neural Information Processing Systems (NeurIPS)*, Sydney, Australia, December 6–12, 2026. <span class="ccf-badge ccf-a">CCF A</span>
 
-<u>Xingwei Chen</u>, <u>Shuaijun Liu</u>, <u>Feiyang You</u>, **Ningxin Su**<sup>*</sup>. “<a class="publication-title" href="/assets/xingwei-iros26.pdf">HeteroTac-Lift: Empirical Lift Admission via Heterogeneous Bilateral Tactile Servoing and Risk-Budgeted Compliance</a>,”, in the Proceedings of the *IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)*, Pittsburgh, PA, USA, September 27-October 1, 2026. <span class="ccf-badge ccf-c">CCF C</span>
-
-
 <u>Shuaijun Liu</u>, <u>Feiyang You</u>, <u>Xingwei Chen</u>, **Ningxin Su**<sup>*</sup>. “<a class="publication-title" href="/assets/shuaijun-icml26.pdf">When Replanning Becomes the Bottleneck: Budgeted Replanning for Embodied Agents</a>,” in the Proceedings of the *Forty-Third International Conference on Machine Learning (ICML)*, Seoul, South Korea, July 6–11, 2026. [[Website](https://nebulis-lab.com/BRACE/)] <span class="ccf-badge ccf-a">CCF A</span>
 
 **Ningxin Su**, <u>Freeman Cheng</u>, Baochun Li. “<a class="publication-title" href="/assets/iwqos26.pdf">Square: Towards Sharing Internet-Scale GPU Clouds Fairly and Efficiently</a>,” in the Proceedings of the *IEEE/ACM International Symposium on Quality of Service (IWQoS)*, Istanbul, Türkiye, June 29–July 2, 2026. [[Slides](/assets/iwqos26-slides.pdf)] <span class="ccf-badge ccf-b">CCF B</span>

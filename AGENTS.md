@@ -32,6 +32,7 @@
 - Keep large assets (PDFs/images) in `content/assets/` and reference them from content.
 
 ## Profile and Publication Preferences
+- On January 2, 2027, Ningxin requested removal of the IROS 2026 paper and related announcements from the website. Keep them off the site unless requested again.
 - Ningxin prefers a white CCF badge with matching colored text and border at the end of each ranked conference paper, after any resource links, in `content/publications.md` (A berry red (#BE2346), B teal, C purple). Omit badges for unlisted venues. Use the CCF seventh edition (2026).
 - On December 17, 2026, Ningxin reported ICLR 2027 acceptance of “D-JEPA: A Decision-Aligned Latent World Model” and “SemanticTree: Grammar-Aware Tree Allocation for Speculative Decoding.” Ningxin confirmed corresponding authorship for both ICLR 2027 papers. Author order is recorded in `content/publications.md`. All coauthors except Qifu Wen and Xi Lin are advised students, including Xuhao Liu.
 - On December 9, 2026, Ningxin requested that the INFOCOM 2027, AAAI 2027, and NeurIPS 2026 entries in `content/publications.md` include conference location and date ranges in the style of the other conference papers. For NeurIPS 2026, use the Sydney main venue rather than its satellite locations.
